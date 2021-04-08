@@ -20,20 +20,27 @@ Afterward, log on to your Odoo server and go to the Apps menu. Turn on debug mod
 
 First off, we need to create an organization token on the Mollie portal. Open the portal and go to organization tokens.
 
+![image](https://user-images.githubusercontent.com/59664044/114076687-3d47ad00-98a7-11eb-87d8-f9f053d47c32.png)
 
-
-Create an organization token with READ rights on all available options.
+Create an organization token with READ rights on all available options.  
 Copy the created token and keep it somewhere safe.
-Note: you cannot see the organisation token a second time on the Mollie backend. So it’s a good idea to store this token in a safe place for future usage
+
+_Note: you cannot see the organisation token a second time on the Mollie backend. So it’s a good idea to store this token in a safe place for future usage_
+
 In the next step we will configure the journal to start synchronizing the settlement as statements: Open Accounting/Invoicing > Configuration > Journals
 
-Select the Mollie journal with which you want to synchronize the settlements.
+![image](https://user-images.githubusercontent.com/59664044/114076810-623c2000-98a7-11eb-9669-e020bcba878d.png)
+
+Select the Mollie journal with which you want to synchronize the settlements.  
 Select “Mollie Synchronisation” under bank feeds and paste the organization token in the appropriate placeholder.
 
+![image](https://user-images.githubusercontent.com/59664044/114076902-7f70ee80-98a7-11eb-99c9-14a1df85f8c8.png)
  
 That’s it. You can start synchronizing your settlements as bank statements to Odoo. Just click the button “Sync Mollie” and select the statements to synchronize:
 
-Maintenance & Support
+![image](https://user-images.githubusercontent.com/59664044/114076964-8ef03780-98a7-11eb-8272-6274b3b21ee9.png)
+
+## Maintenance & Support
 For support please contact Mollie support by mail support@mollie.com
 This module is maintained by Applix.
 www.applix.be
