@@ -1,0 +1,55 @@
+# Welcome to the Wiki page of the Mollie Odoo Payment acquirer module. 
+
+Here you can find information about how to install, update and configure the Mollie Payment Gateway extension into your Odoo environment.
+
+Please always use the appropriate version for your database version.
+
+Currently supported versions are:
+* 	V14
+*	V13
+* 	V12
+
+## Installation
+
+To install this module on Odoo, you need to:
+
+Download the module and add it to your Odoo addons folder or click the ‘deploy on Odoo.sh’ button on the Odoo app store. The name of the module is mollie_shipment_sync
+
+Afterward, log on to your Odoo server and go to the Apps menu. Turn on debug mode and update the list by clicking on the "Update Apps List" link. Now install the module mollie_shipment_sync by clicking on the install button.
+
+## Quick Start Configuration
+
+Installing this module will enable users to update the quantity information that was delivered to the customer. This is needed for Klarna (to confirm that the goods are delivered and to release the payment). With this module there is no need to go to the Mollie dashboard and to manually release the payment. No pre-configuration is needed. Just install the module and start using it.
+
+There are 2 possible scenarios.
+
+## Scenario 1: without Inventory module.
+
+When the inventory module of Odoo is not installed. It is possible on the sales order to update the delivered quantity manually. To do so edit the sales order and just update the quantity accordingly.
+
+[image](https://user-images.githubusercontent.com/59664044/114077844-83514080-98a8-11eb-8e65-19c57ce3ffb9.png)
+
+ 
+Save the sales order and click “Sync shipment”. Mollie will be updated and the payment will be released.
+
+## Scenario 2: with the inventory module.
+
+In this case the delivered quantity is non-editable on the sales order. Just confirm the delivery slip following the standard Odoo flow. Once the delivery slip is confirmed, go to the sales order and click “Sync shipment”. This will update the information on the Mollie dashboard and release the payment of that order.
+
+## Enable automatic sync.
+To avoid having to click the “Sync shipment” button every time we are shipping products, we have the option to enable automatic synchronization. To enable this go to the payment acquirer and enable the option “Mollie Auto Sync Shipment”. This will run a cron job every hour.
+
+![image](https://user-images.githubusercontent.com/59664044/114081644-1be9bf80-98ad-11eb-8ad6-234e8fa4f355.png)
+ 
+You can change the time between 2 synchronizations by adjusting the scheduled action “Mollie: sync shipment data”. To do so go to debug mode.  
+Navigate to Settings / Technical / Scheduled Actions / Mollie: sync shipment data and adjust the settings according to your preferences:
+
+![image](https://user-images.githubusercontent.com/59664044/114081756-3e7bd880-98ad-11eb-88d4-17eb8ea9f251.png)
+ 
+## Maintenance & Support
+For support please contact Mollie support by mail support@mollie.com.    
+This module is maintained by Applix.    
+[www.applix.be](www.applix.be)  
+[odoo@applix.be](mailto:odoo@applix.be)  
+
+
