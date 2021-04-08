@@ -9,9 +9,9 @@ Here you can find information about how to install, update and configure each of
 ### Some general notes:
 * Please always use the appropriate version for your database version.
 * Currently supported versions are:
-* * V14
-* * V13
-* * V12
+* V14
+* V13
+* V12
 
 ## Maintenance & Support
 For support please contact Mollie support by mail support@mollie.com.    
