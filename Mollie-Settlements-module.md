@@ -1,4 +1,4 @@
-# Welcome to the Wiki page of the Mollie Odoo Settlement module.   
+## General
 Here you can find information about how to install, update and configure the Mollie Settlement module extension into your Odoo environment.
 
 Please always use the appropriate version for your database version.
