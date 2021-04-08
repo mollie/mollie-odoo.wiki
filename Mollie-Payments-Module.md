@@ -1,4 +1,4 @@
-# Mollie Odoo Payment acquirer module. 
+## General 
 Here you can find information about how to install, update and configure the Mollie Payment Gateway extension into your Odoo environment.  
 Please always use the appropriate version for your database version.  
 Currently supported versions are:
