@@ -2,9 +2,9 @@
 Here you can find information about how to install, update and configure each of the Mollie Odoo extension.
 
 ### Our individual pages:
-[Mollie Payments module](www.github.com/mollie/mollie-odoo/wiki/Mollie Payments module)
-Mollie Settlement module
-Mollie Shipment Sync module
+[Mollie Payments module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module)  
+Mollie Settlement module  
+Mollie Shipment Sync module  
 
 ### Some general notes:
 * Please always use the appropriate version for your database version.
