@@ -15,6 +15,7 @@ Download the module and add it to your Odoo addons folder or click the ‘deploy
 The module needs the python dependency “mollie-api-python”. On Odoo.sh add the requirements.txt file to the root of your project or install the dependencies by running this command on your server: “pip3 install -r requirements.txt”.  
 
 Afterward, log on to your Odoo server and go to the Apps menu. Turn on debug mode and update the list by clicking on the "Update Apps List" link. Now install the module payment_mollie_official by clicking on the install button.
+
 ## Quick Start Configuration
 Open Accounting/Invoicing > Configuration > Payments > Payment Acquirers.  
 
@@ -24,17 +25,23 @@ Fill the API keys and credentials. You can find these on your Mollie dashboard u
 
 Copy the Live & Test API key into the appropriate fields in Odoo. Copy the Profile ID as well if you want to accept credit card payments. This is mandatory as the Mollie module is using Mollie Components during checkout.
 
-
+![payments module1](https://user-images.githubusercontent.com/59664044/114063371-d28f7500-9898-11eb-978b-0caa5faf763e.png)
+![payments module2](https://user-images.githubusercontent.com/59664044/114063374-d3280b80-9898-11eb-9db7-d06a866198f3.png)
 
 Click on Mollie Payment Methods tab and click on sync payment method button. This will fetch the activated payments that are active on the dashboard. Supported payment icons are fetched or downloaded from the Mollie API automatically.
 
 
-Note: if changes are made on the Mollie dashboard, the changes will only reflect in Odoo after the Sync Payment methods is clicked again.
+_Note: if changes are made on the Mollie dashboard, the changes will only reflect in Odoo after the Sync Payment methods is clicked again._
+
+![payments module3](https://user-images.githubusercontent.com/59664044/114063377-d3c0a200-9898-11eb-89e8-53109cdb64bc.png)
 
 The last mandatory setting is to set the default Journal that will be used for the payment transactions. We strongly recommend creating a separate journal for Mollie.
 
+![payments module4](https://user-images.githubusercontent.com/59664044/114063379-d4593880-9898-11eb-8645-5596f206ea02.png)
+
 Move the State of the payment provider to ‘Enabled’ and you are good to go! From now on you can accept payments on your webshop or send out payment links.
 
+![payments module5](https://user-images.githubusercontent.com/59664044/114063381-d4f1cf00-9898-11eb-9e11-f929630dc5d0.png)
  
 ## Set up a different payment journal for each payment method:
 Mollie is able to specify the journal on which the payments will be booked per payment method. This makes it easier to reconcile the payments within the correct journal. In this example we will set up a different journal for Paypal.
@@ -42,33 +49,45 @@ Mollie is able to specify the journal on which the payments will be booked per p
 To set this up in the mollie gateway we should first set up our payment journals.
 Open the invoicing or accounting App. Click on the Configuration / Payments journals.
 
+![payments module6](https://user-images.githubusercontent.com/59664044/114063383-d4f1cf00-9898-11eb-9179-93569165ba67.png)
 
 In this example we will create a new journal “Paypal”.
 Once this is done, you can set the journal on the desired payment method in the Mollie payment acquirer module.
 
+![payments module7](https://user-images.githubusercontent.com/59664044/114063386-d622fc00-9898-11eb-9a94-c8562f52a175.png)
 
 That’s it, now all paypal payments will be set on the correct journal, which will make it easier to reconcile the paypal invoices later.
+
 ## Configure vouchers
 With Mollie it is possible to accept vouchers as a payment method.  To be able to do this we need to let Mollie know which products we are selling. This can be handled on category level or on product level.
 
 To set the type of voucher on category level go to Invoicing / Configuration / Payment Acquirers and choose Mollie.  
 Open the tab Voucher Configuration and set the corresponding category to match the correct voucher type.  
 
-Note: only 1 category can be matched with 1 voucher type.
+![payments module8](https://user-images.githubusercontent.com/59664044/114063388-d6bb9280-9898-11eb-8694-f056f3dc84b5.png)
+
+_Note: only 1 category can be matched with 1 voucher type._
 
 To set the voucher type on a product. Open the product template and set the voucher type.
 
+![payments module9](https://user-images.githubusercontent.com/59664044/114063391-d7ecbf80-9898-11eb-8681-94f54aaddeef.png)
 
-Note: the voucher type on the product will overrule the product type set in the category in case there is a conflict.  
+_Note: the voucher type on the product will overrule the product type set in the category in case there is a conflict._  
+
 ## How to refund?
 It is possible to refund your customer directly within Odoo. This is handled by credit notes. Any credit note that is created from a sales order or invoice that was paid with Mollie will show an extra option:
+
+![payments module10](https://user-images.githubusercontent.com/59664044/114063395-d91dec80-9898-11eb-86ad-dfad0b973786.png)
 
 When clicking the button. The pop up will ask you to refund the amount equal to the invoice. If a part of the invoice is non refundable, then the maximum amount refundable will be set.
 In this example 10€ was paid with a voucher, which is not refundable:
 
-Clicking the create payment button will immediately refund the customer.  
+![payments module11](https://user-images.githubusercontent.com/59664044/114063399-d9b68300-9898-11eb-968d-c2210ddb2522.png)
+
+Clicking the create payment button will immediately refund the customer. 
+ 
 ## Maintenance & Support
-For support please contact Mollie support by mail support@mollie.com.  
-This module is maintained by Applix.  
-[www.applix.be](www.applix.be)
-[odoo@applix.be](mailto:odoo@applix.be)
+For support please contact Mollie support by mail support@mollie.com.    
+This module is maintained by Applix.    
+[www.applix.be](www.applix.be)  
+[odoo@applix.be](mailto:odoo@applix.be)  
