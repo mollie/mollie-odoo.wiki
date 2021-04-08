@@ -3,7 +3,7 @@ Here you can find information about how to install, update and configure each of
 
 ### Our individual pages:
 [Mollie Payments module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module)  
-[Mollie Settlement module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Settlements-module) 
+[Mollie Settlement module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Settlements-module)  
 [Mollie Shipment Sync module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Shipment-Sync-module)  
 
 ### Some general notes:
