@@ -21,18 +21,18 @@ Afterward, log on to your Odoo server and go to the Apps menu. Turn on debug mod
 
 Installing this module will enable users to update the quantity information that was delivered to the customer. This is needed for Klarna (to confirm that the goods are delivered and to release the payment). With this module there is no need to go to the Mollie dashboard and to manually release the payment. No pre-configuration is needed. Just install the module and start using it.
 
-There are 2 possible scenarios.
+## There are 2 possible scenarios.
 
-## Scenario 1: without Inventory module.
+### Scenario 1: without Inventory module.
 
 When the inventory module of Odoo is not installed. It is possible on the sales order to update the delivered quantity manually. To do so edit the sales order and just update the quantity accordingly.
 
-[image](https://user-images.githubusercontent.com/59664044/114077844-83514080-98a8-11eb-8e65-19c57ce3ffb9.png)
+![image](https://user-images.githubusercontent.com/59664044/114081919-7420c180-98ad-11eb-8021-a3c36a36dea5.png)
 
  
 Save the sales order and click “Sync shipment”. Mollie will be updated and the payment will be released.
 
-## Scenario 2: with the inventory module.
+### Scenario 2: with the inventory module.
 
 In this case the delivered quantity is non-editable on the sales order. Just confirm the delivery slip following the standard Odoo flow. Once the delivery slip is confirmed, go to the sales order and click “Sync shipment”. This will update the information on the Mollie dashboard and release the payment of that order.
 
