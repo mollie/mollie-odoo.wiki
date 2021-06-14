@@ -34,7 +34,7 @@ In the next step we will configure the journal to start synchronizing the settle
 Select the Mollie journal with which you want to synchronize the settlements.  
 Select “Mollie Synchronisation” under bank feeds and paste the organization token in the appropriate placeholder.
 
-![image](https://user-images.githubusercontent.com/59664044/114076902-7f70ee80-98a7-11eb-99c9-14a1df85f8c8.png)
+![image](https://user-images.githubusercontent.com/59664044/121893173-f601f080-cd1d-11eb-9325-29face4d1660.png)
  
 That’s it. You can start synchronizing your settlements as bank statements to Odoo. Just click the button “Sync Mollie” and select the statements to synchronize:
 
