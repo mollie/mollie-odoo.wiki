@@ -1,4 +1,4 @@
-# Welcome to the Wiki page of the Mollie Odoo 
+# Welcome to the Wiki page of Mollie Odoo 
 Here you can find information about how to install, update and configure each of the Mollie Odoo extension.
 
 ### Our individual pages:
