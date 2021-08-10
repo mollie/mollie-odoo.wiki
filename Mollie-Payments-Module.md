@@ -1,4 +1,12 @@
-## General 
+- [General](#general)
+- [Installation](#installation)
+- [Quick Start Configuration](#quickstartconfiguration)
+- [Set up a different payment journal for each payment method](#setupadifferentpaymentjournalforeachpaymentmethod)
+- [Configure vouchers](#configurevouchers)
+- [How to refund](#howtorefund)
+- [Maintenance & Support](#maintenance&support)
+
+## General
 Here you can find information about how to install, update and configure the Mollie Payment Gateway extension into your Odoo environment.  
 Please always use the appropriate version for your database version.  
 Currently supported versions are:
@@ -43,7 +51,7 @@ Move the State of the payment provider to ‘Enabled’ and you are good to go! 
 
 ![payments module5](https://user-images.githubusercontent.com/59664044/114063381-d4f1cf00-9898-11eb-9e11-f929630dc5d0.png)
  
-## Set up a different payment journal for each payment method:
+## Set up a different payment journal for each payment method
 Mollie is able to specify the journal on which the payments will be booked per payment method. This makes it easier to reconcile the payments within the correct journal. In this example we will set up a different journal for Paypal.
 
 To set this up in the mollie gateway we should first set up our payment journals.
@@ -74,7 +82,7 @@ To set the voucher type on a product. Open the product template and set the vouc
 
 _Note: the voucher type on the product will overrule the product type set in the category in case there is a conflict._  
 
-## How to refund?
+## How to refund
 It is possible to refund your customer directly within Odoo. This is handled by credit notes. Any credit note that is created from a sales order or invoice that was paid with Mollie will show an extra option:
 
 ![payments module10](https://user-images.githubusercontent.com/59664044/114063395-d91dec80-9898-11eb-86ad-dfad0b973786.png)
