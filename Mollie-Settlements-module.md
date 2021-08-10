@@ -1,3 +1,8 @@
+- [General](#general)
+- [Installation](#installation)
+- [Quick Start Configuration](#quick-start-configuration)
+- [Maintenance and Support](#maintenance-and-support)
+
 ## General
 Here you can find information about how to install, update and configure the Mollie Settlement module extension into your Odoo environment.
 
@@ -40,7 +45,7 @@ That’s it. You can start synchronizing your settlements as bank statements to 
 
 ![image](https://user-images.githubusercontent.com/59664044/114076964-8ef03780-98a7-11eb-8272-6274b3b21ee9.png)
 
-## Maintenance & Support
+## Maintenance and Support
 For support please contact Mollie support by mail support@mollie.com.    
 This module is maintained by Applix.    
 [www.applix.be](www.applix.be)  
