@@ -1,10 +1,10 @@
 - [General](#general)
 - [Installation](#installation)
-- [Quick Start Configuration](#quickstartconfiguration)
-- [Set up a different payment journal for each payment method](#setupadifferentpaymentjournalforeachpaymentmethod)
-- [Configure vouchers](#configurevouchers)
-- [How to refund](#howtorefund)
-- [Maintenance & Support](#maintenance&support)
+- [Quick Start Configuration](#quick-start-configuration)
+- [Set up a different payment journal for each payment method](#set-up-a-different-payment-journal-for-each-payment-method)
+- [Configure vouchers](#configure-vouchers)
+- [How to refund](#how-to-refund)
+- [Maintenance & Support](#maintenance-&-support)
 
 ## General
 Here you can find information about how to install, update and configure the Mollie Payment Gateway extension into your Odoo environment.  
