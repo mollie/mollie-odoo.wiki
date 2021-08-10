@@ -4,7 +4,7 @@
 - [Set up a different payment journal for each payment method](#set-up-a-different-payment-journal-for-each-payment-method)
 - [Configure vouchers](#configure-vouchers)
 - [How to refund](#how-to-refund)
-- [Maintenance & Support](#maintenance-&-support)
+- [Maintenance and Support](#maintenance-and-support)
 
 ## General
 Here you can find information about how to install, update and configure the Mollie Payment Gateway extension into your Odoo environment.  
@@ -94,7 +94,7 @@ In this example 10€ was paid with a voucher, which is not refundable:
 
 Clicking the create payment button will immediately refund the customer. 
  
-## Maintenance & Support
+## Maintenance and Support
 For support please contact Mollie support by mail support@mollie.com.    
 This module is maintained by Applix.    
 [www.applix.be](www.applix.be)  
