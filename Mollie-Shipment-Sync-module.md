@@ -1,3 +1,11 @@
+- [General](#general)
+- [Installation](#installation)
+- [Quick Start Configuration](#quick-start-configuration)
+- [Scenario 1: without Inventory module](#scenario-1:-without-inventory-module.)
+- [Scenario 2: with the inventory module](#scenario-2:-with-the-inventory-module.)
+- [Enable automatic sync](#enable-automatic-sync.)
+- [Maintenance and Support](#maintenance-and-support)
+
 ## General 
 
 Here you can find information about how to install, update and configure the Mollie Payment Gateway extension into your Odoo environment.
@@ -47,7 +55,7 @@ Navigate to Settings / Technical / Scheduled Actions / Mollie: sync shipment dat
 
 ![image](https://user-images.githubusercontent.com/59664044/114081756-3e7bd880-98ad-11eb-88d4-17eb8ea9f251.png)
  
-## Maintenance & Support
+## Maintenance and Support
 For support please contact Mollie support by mail support@mollie.com.    
 This module is maintained by Applix.    
 [www.applix.be](www.applix.be)  
