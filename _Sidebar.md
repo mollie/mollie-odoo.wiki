@@ -1,4 +1,4 @@
-### Our individual pages:
+### quick links:
 [Mollie Payments module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module)
 - [General](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#general)
 - [Installation](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#installation)
