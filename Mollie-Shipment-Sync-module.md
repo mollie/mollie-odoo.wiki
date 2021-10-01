@@ -63,6 +63,7 @@ Navigate to Settings / Technical / Scheduled Actions / Mollie: sync shipment dat
 ![image](https://user-images.githubusercontent.com/59664044/114081756-3e7bd880-98ad-11eb-88d4-17eb8ea9f251.png)
  
 ## Maintenance and Support
+V15 Mollie standard futures are included in native Odoo. For troubleshooting please consult: https://www.odoo.com/documentation/
 For support please contact Mollie support by mail support@mollie.com.    
 This module is maintained by Applix.    
 [www.applix.be](www.applix.be)  
