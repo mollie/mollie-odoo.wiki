@@ -97,6 +97,13 @@ In this example 10€ was paid with a voucher, which is not refundable:
 Clicking the create payment button will immediately refund the customer. 
  
 ## Maintenance and Support
+### V15 (standard functions)
+
+Mollie standard futures are included in native Odoo. 
+For troubleshooting please consult: https://www.odoo.com/documentation/
+
+### V14 (and advanced extensions V15)
+
 For support please contact Mollie support by mail support@mollie.com.    
 This module is maintained by Applix.    
 [www.applix.be](www.applix.be)  
