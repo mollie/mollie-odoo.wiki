@@ -6,6 +6,9 @@
 - [Set up a different payment journal for each payment method](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#set-up-a-different-payment-journal-for-each-payment-method)
 - [Configure vouchers](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#configure-vouchers)
 - [How to refund](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#how-to-refund)
+- [How to add new translations](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#how-to-add-new-translations-for-payment-methods)
+- [How to add new icons for payment methods](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#how-to-add-new-icons-for-payment-methods)
+- [How to configure extra fees](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#how-to-configure-extra-fees)
 - [Maintenance and Support](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#maintenance-and-support)
 
 [Mollie Settlement module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Settlements-module) 
