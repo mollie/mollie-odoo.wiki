@@ -1,5 +1,7 @@
 # Welcome to the Wiki page of Mollie Odoo 
-Here you can find information about how to install, update and configure each of the Mollie Odoo extension.
+The Mollie Odoo standard features have been integrated in native Odoo as of V15. 
+You can find extra information in this wiki for the advanced feature extensions available in the public marketplace.
+Information on how to install, update and configure each of the Mollie Odoo advanced extensions.
 
 ### Our individual pages:
 [Mollie Payments module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module)  
@@ -9,9 +11,10 @@ Here you can find information about how to install, update and configure each of
 ### Some general notes:
 * Please always use the appropriate version for your database version.
 * Currently supported versions are:
-> V14  
-> V13  
-> V12  
+> V15 (Native integration within Odoo)
+> V14 (Stand-alone app)
+> V13 (Stand-alone app) 
+> V12 (Stand-alone app)
 
 ## Maintenance & Support
 For support please contact Mollie support by mail support@mollie.com.    
