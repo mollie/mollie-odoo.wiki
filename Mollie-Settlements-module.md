@@ -48,6 +48,13 @@ That’s it. You can start synchronizing your settlements as bank statements to 
 ![image](https://user-images.githubusercontent.com/59664044/114076964-8ef03780-98a7-11eb-8272-6274b3b21ee9.png)
 
 ## Maintenance and Support
+### V15 (standard functions)
+
+Mollie standard futures are included in native Odoo. 
+For troubleshooting please consult: https://www.odoo.com/documentation/
+
+### V14 (and advanced extensions V15)
+
 For support please contact Mollie support by mail support@mollie.com.    
 This module is maintained by Applix.    
 [www.applix.be](www.applix.be)  
