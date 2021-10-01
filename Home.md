@@ -11,10 +11,10 @@ Information on how to install, update and configure each of the Mollie Odoo adva
 ### Some general notes:
 * Please always use the appropriate version for your database version.
 * Currently supported versions are:
-> V15 (Native integration within Odoo)
-> V14 (Stand-alone app)
-> V13 (Stand-alone app) 
-> V12 (Stand-alone app)
+> * V15 (Native integration within Odoo)
+> * V14 (Stand-alone app)
+> * V13 (Stand-alone app) 
+> * V12 (Stand-alone app)
 
 ## Maintenance & Support
 For support please contact Mollie support by mail support@mollie.com.    
