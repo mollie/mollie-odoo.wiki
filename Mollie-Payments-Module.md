@@ -109,6 +109,12 @@ When you want to add new payment icons to a payment method you can search for th
 
 ![image](https://user-images.githubusercontent.com/57197399/135594451-58e66a45-802e-4515-b3ec-ce52beeb49a0.png)
 
+## How to configure extra fees
+If you want to add additional fees for payments through Mollie you can configure them under 'Payment Acquirers > Mollie > Tab Fees'.
+There is a possibility to distinguish between fixed or variable fees for both domestic and international payments. Setting up both fixed and variable fees together is supported. Your personal fee will be added to the total payment fee.
+
+![image](https://user-images.githubusercontent.com/57197399/135595269-b61b764c-b96a-40fe-a331-3f73d6e9ace6.png)
+
 ## Maintenance and Support
 ### V15 (standard functions)
 
