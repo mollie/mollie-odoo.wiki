@@ -115,6 +115,10 @@ There is a possibility to distinguish between fixed or variable fees for both do
 
 ![image](https://user-images.githubusercontent.com/57197399/135595269-b61b764c-b96a-40fe-a331-3f73d6e9ace6.png)
 
+Check the box for add extra fees.
+4 fields will appear to configure the specific fees.
+Note that variables fees are percentage based.
+
 ## Maintenance and Support
 ### V15 (standard functions)
 
