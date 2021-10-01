@@ -7,9 +7,11 @@
 - [Maintenance and Support](#maintenance-and-support)
 
 ## General
+The Mollie Odoo standard features have been integrated in native Odoo as of V15. 
 Here you can find information about how to install, update and configure the Mollie Payment Gateway extension into your Odoo environment.  
 Please always use the appropriate version for your database version.  
 Currently supported versions are:
+* V15
 * V14
 * V13
 * V12
