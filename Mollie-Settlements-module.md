@@ -51,7 +51,7 @@ That’s it. You can start synchronizing your settlements as bank statements to 
 ### V15 (standard functions)
 
 Mollie standard futures are included in native Odoo. 
-For troubleshooting please consult: https://www.odoo.com/documentation/
+For troubleshooting please consult: https://www.odoo.com/documentation/15.0/applications/general/payment_acquirers/mollie.html?highlight=mollie#mollie
 
 ### V14 (and advanced extensions V15)
 
