@@ -1,5 +1,5 @@
 ### quick links:
-[Mollie Payments module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module)
+[Mollie Payments module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-(extended)-Module)
 - [General](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#general)
 - [Installation](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#installation)
 - [Quick Start Configuration](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module#quick-start-configuration)
