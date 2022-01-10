@@ -4,7 +4,7 @@ You can find extra information in this wiki for the advanced feature extensions 
 Information on how to install, update and configure each of the Mollie Odoo advanced extensions.
 
 ### Our individual pages:
-[Mollie Payments module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module)  
+[Mollie Payments (extended) module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-Module)  
 [Mollie Settlement module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Settlements-module)  
 [Mollie Shipment Sync module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Shipment-Sync-module)  
 
