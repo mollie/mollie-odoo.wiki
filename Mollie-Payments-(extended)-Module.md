@@ -4,6 +4,7 @@
 - [Set up a different payment journal for each payment method](#set-up-a-different-payment-journal-for-each-payment-method)
 - [Configure vouchers](#configure-vouchers)
 - [How to refund](#how-to-refund)
+- [How to set up single-click credit card payments](#How-to-set-up-single-click-credit-card-payments)
 - [Maintenance and Support](#maintenance-and-support)
 
 ## General
@@ -85,7 +86,8 @@ To set the voucher type on a product. Open the product template and set the vouc
 _Note: the voucher type on the product will overrule the product type set in the category in case there is a conflict._  
 
 ## How to refund
-It is possible to refund your customer directly within Odoo. This is handled by credit notes. Any credit note that is created from a sales order or invoice that was paid with Mollie will show an extra option:
+### Standard method
+It is possible to refund your customer directly within Odoo.  This is handled by credit notes. Any credit note that is created from a sales order or invoice that was paid with Mollie will show an extra option:
 
 ![payments module10](https://user-images.githubusercontent.com/59664044/114063395-d91dec80-9898-11eb-86ad-dfad0b973786.png)
 
@@ -95,6 +97,20 @@ In this example 10€ was paid with a voucher, which is not refundable:
 ![payments module11](https://user-images.githubusercontent.com/59664044/114063399-d9b68300-9898-11eb-968d-c2210ddb2522.png)
 
 Clicking the create payment button will immediately refund the customer. 
+
+### Refund without credit note
+
+There is another way to refund a payment directly, however, the system will not generate a credit note. The credit note will have to be generated manually.
+
+On the payment itself there is a button 'refund'
+
+![image](https://user-images.githubusercontent.com/57197399/148798146-ad68d2f7-e0d9-4d37-84a5-086e1de875cc.png)
+
+Clicking the refund button will allow you to select your refund amount
+
+![image](https://user-images.githubusercontent.com/57197399/148798223-31110746-1041-4113-9761-181caf5d18a9.png)
+
+
 
 ## How to add new translations for payment methods
 When you have added a new language in Odoo the payment method translations are not updated by default.
@@ -123,6 +139,16 @@ There is a possibility to distinguish between fixed or variable fees for both do
 Check the box for add extra fees.
 4 fields will appear to configure the specific fees.
 Note that variables fees are percentage based.
+
+## How to set up single-click credit card payments
+If you want to enable single-click credit card payments through Mollie you can configure them under 'Payment Acquirers > Mollie > Tab Credentials'. Enable the checkbox 
+
+![image](https://user-images.githubusercontent.com/57197399/148792364-13d35944-2df9-4ba2-94e8-f40b0ebeef06.png)
+
+This will enable the user to use saved cards on file or enter a new card.
+![image](https://user-images.githubusercontent.com/57197399/148794619-7f1789bb-ced0-4ebc-b77d-c6ae459920f8.png)
+The user can also opt to save their card details.
+![image](https://user-images.githubusercontent.com/57197399/148795314-ac729037-89b5-42de-b2c2-b5831152fce4.png)
 
 ## Maintenance and Support
 ### V15 (standard functions)
