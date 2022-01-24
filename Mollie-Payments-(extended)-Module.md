@@ -27,6 +27,8 @@ The module needs the python dependency “mollie-api-python”. On Odoo.sh add t
 
 Afterward, log on to your Odoo server and go to the Apps menu. Turn on debug mode and update the list by clicking on the "Update Apps List" link. Now install the module payment_mollie_official by clicking on the install button.
 
+_Note: Should you encounter a '500 internal server error' please refer to section [Manually upgrade module](#Manually Upgrade Module) _
+
 ## Quick Start Configuration
 Open Accounting/Invoicing > Configuration > Payments > Payment Acquirers.  
 
@@ -164,6 +166,19 @@ This will enable the user to use saved cards on file or enter a new card.
 ![image](https://user-images.githubusercontent.com/57197399/148794619-7f1789bb-ced0-4ebc-b77d-c6ae459920f8.png)
 The user can also opt to save their card details.
 ![image](https://user-images.githubusercontent.com/57197399/148795314-ac729037-89b5-42de-b2c2-b5831152fce4.png)
+
+## Manually Upgrade Module
+Whenever there is a deployment on an odoo server, the impacted module(s) need(s) to be reloaded.
+Sometimes the web view is affected and it is not possible for the user to do the update through the GUI.
+
+![image](https://user-images.githubusercontent.com/57197399/150821164-48bf5cb5-0d37-41ea-a41f-fead2e8691e0.png)
+
+In this case please navigate to the Editor in your odoo.sh cockpit
+
+![image](https://user-images.githubusercontent.com/57197399/150816527-d26dc2bd-f416-4fca-86c2-c12e84f187dc.png)
+![image](https://user-images.githubusercontent.com/57197399/150820711-dc5d7b3f-74ac-492d-9623-7f6fbe6ffcdc.png)
+![image](https://user-images.githubusercontent.com/57197399/150820768-57a42d91-b641-4791-91ab-ff6f430effca.png)
+
 
 ## Maintenance and Support
 ### V15 (standard functions)
