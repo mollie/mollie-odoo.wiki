@@ -10,7 +10,7 @@
 - [How to add new icons for payment methods](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-(extended)-Module#how-to-add-new-icons-for-payment-methods)
 - [How to configure extra fees](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-(extended)-Module#how-to-configure-extra-fees)
 - [How to set up single-click credit card payments](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-(extended)-Module#How-to-set-up-single-click-credit-card-payments)
-- [Maintenance and Support](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-(extended)-Modulee#maintenance-and-support)
+- [Maintenance and Support](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-(extended)-Module#maintenance-and-support)
 
 [Mollie Settlement module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Settlements-module) 
 - [General](https://github.com/mollie/mollie-odoo/wiki/Mollie-Settlements-module#general)
