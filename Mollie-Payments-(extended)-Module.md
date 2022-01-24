@@ -5,6 +5,7 @@
 - [Configure vouchers](#configure-vouchers)
 - [How to refund](#how-to-refund)
 - [How to set up single-click credit card payments](#How-to-set-up-single-click-credit-card-payments)
+- [Manually upgrade module](#Manually-Upgrade-Module)
 - [Maintenance and Support](#maintenance-and-support)
 
 ## General
@@ -27,7 +28,8 @@ The module needs the python dependency “mollie-api-python”. On Odoo.sh add t
 
 Afterward, log on to your Odoo server and go to the Apps menu. Turn on debug mode and update the list by clicking on the "Update Apps List" link. Now install the module payment_mollie_official by clicking on the install button.
 
-_Note: Should you encounter a '500 internal server error' please refer to section [Manually upgrade module](#Manually Upgrade Module) _
+_Note: Should you encounter a '500 internal server error' please refer to section [Manually upgrade module](#Manually-Upgrade-Module)_
+
 
 ## Quick Start Configuration
 Open Accounting/Invoicing > Configuration > Payments > Payment Acquirers.  
