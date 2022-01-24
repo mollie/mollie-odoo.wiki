@@ -130,6 +130,21 @@ When you want to add new payment icons to a payment method you can search for th
 
 ![image](https://user-images.githubusercontent.com/57197399/135594451-58e66a45-802e-4515-b3ec-ce52beeb49a0.png)
 
+_Note:_ When the payment icons are outdated or the icons of a previous payment provider are still stored there is a way to refresh the look of the icons. To refresh the icons you need to enable the developer mode in odoo (1). 
+Go to Configuration > Payment icons (2)
+Delete Select all (applicable) icons (3)(4)
+
+![image](https://user-images.githubusercontent.com/57197399/150796599-5c5e93d2-6365-4afe-808a-c6994b60c2cb.png)
+
+![image](https://user-images.githubusercontent.com/57197399/150796699-fc72eb02-4bb9-4bf1-9980-929166a5d88d.png)
+
+Delete the mollie payment methods (5)
+Resync the payment methods (6)
+
+![image](https://user-images.githubusercontent.com/57197399/150797344-c9ff929a-30d3-4d0b-b114-46b134d27465.png)
+
+
+
 ## How to configure extra fees
 If you want to add additional fees for payments through Mollie you can configure them under 'Payment Acquirers > Mollie > Tab Fees'.
 There is a possibility to distinguish between fixed or variable fees for both domestic and international payments. Setting up both fixed and variable fees together is supported. Your personal fee will be added to the total payment fee.
