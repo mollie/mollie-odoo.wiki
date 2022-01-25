@@ -181,6 +181,8 @@ In this case please navigate to the Editor in your odoo.sh cockpit
 ![image](https://user-images.githubusercontent.com/57197399/150820711-dc5d7b3f-74ac-492d-9623-7f6fbe6ffcdc.png)
 ![image](https://user-images.githubusercontent.com/57197399/150820768-57a42d91-b641-4791-91ab-ff6f430effca.png)
 
+If you feel comfortable with Shell commands you can also try this command as an alternative
+![image](https://user-images.githubusercontent.com/57197399/150966605-ab3747aa-276d-454f-a48a-f8acd1b40295.png)
 
 ## Maintenance and Support
 ### V15 (standard functions)
