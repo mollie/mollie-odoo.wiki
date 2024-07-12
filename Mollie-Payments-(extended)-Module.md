@@ -70,10 +70,10 @@ Mollie is able to specify the journal on which the payments will be booked per p
 To set this up in the mollie gateway we should first set up our payment journals.
 Open the invoicing or accounting App. Click on the Configuration / Payments journals.
 
-![payments module6](https://user-images.githubusercontent.com/59664044/114063383-d4f1cf00-9898-11eb-9179-93569165ba67.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/d6d7dd5f-66df-40a9-a749-a817c3e1ac3f">
 
 In this example we will create a new journal “Paypal”.
-Once this is done, you can set the journal on the desired payment method in the Mollie payment acquirer module.
+Once this is done, you can set the journal on the desired payment method in the Mollie payment provider module.
 
 ![payments module7](https://user-images.githubusercontent.com/59664044/114063386-d622fc00-9898-11eb-9a94-c8562f52a175.png)
 
