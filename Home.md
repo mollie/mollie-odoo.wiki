@@ -24,5 +24,5 @@ For troubleshooting please consult: https://www.odoo.com/documentation/17.0/appl
 
 For support please contact Mollie support by mail support@mollie.com.    
 This module is maintained by Droggol.    
-[www.droggol.com](www.droggol.com)  
+[www.droggol.com](https://www.droggol.com)  
 [odoo@droggol.be](mailto:odoo@droggol.be)  
