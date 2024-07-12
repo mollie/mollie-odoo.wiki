@@ -1,6 +1,6 @@
 # Welcome to the Wiki page of Mollie Odoo 
 The Mollie Odoo standard features have been integrated in native Odoo as of V15. 
-You can find extra information in this wiki for the advanced feature extensions available in the public marketplace (odoo.com/apps).
+You can find extra information in this wiki for the advanced feature extensions available in the [public marketplace](odoo.com/apps).
 Information on how to install, update and configure each of the Mollie Odoo advanced extensions.
 
 ### Our individual pages:
@@ -20,7 +20,7 @@ Information on how to install, update and configure each of the Mollie Odoo adva
 Mollie standard futures are included in native Odoo. 
 For troubleshooting please consult: https://www.odoo.com/documentation/17.0/applications/general/payment_acquirers/mollie.html?highlight=mollie#mollie
 
-### advanced extensions
+### Advanced extensions
 
 For support please contact Mollie support by mail support@mollie.com.    
 This module is maintained by Droggol.    
