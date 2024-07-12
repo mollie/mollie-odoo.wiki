@@ -12,10 +12,9 @@ Here you can find information about how to install, update and configure the Mol
 Please always use the appropriate version for your database version.
 
 Currently supported versions are:
-* V15
-* 	V14
-*	V13
-* 	V12
+* V17
+* 	V16
+*	V15
 
 ## Installation
 
