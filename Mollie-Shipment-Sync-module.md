@@ -38,8 +38,7 @@ Installing this module will enable users to update the quantity information that
 
 When the inventory module of Odoo is not installed. It is possible on the sales order to update the delivered quantity manually. To do so edit the sales order and just update the quantity accordingly.
 
-![image](https://user-images.githubusercontent.com/59664044/114081919-7420c180-98ad-11eb-8021-a3c36a36dea5.png)
-
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/d9a63f0c-3a9d-4dea-b206-2c578acb1cd7">
  
 Save the sales order and click “Sync shipment”. Mollie will be updated and the payment will be released.
 
