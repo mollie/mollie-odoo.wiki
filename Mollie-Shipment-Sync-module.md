@@ -39,6 +39,7 @@ Installing this module will enable users to update the quantity information that
 When the inventory module of Odoo is not installed. It is possible on the sales order to update the delivered quantity manually. To do so edit the sales order and just update the quantity accordingly.
 
 <img width="1710" alt="image" src="https://github.com/user-attachments/assets/d9a63f0c-3a9d-4dea-b206-2c578acb1cd7">
+
  
 Save the sales order and click “Sync shipment”. Mollie will be updated and the payment will be released.
 
@@ -51,26 +52,28 @@ Save the sales order and click “Sync shipment”. Mollie will be updated and t
 In this case the delivered quantity is non-editable on the sales order. Just confirm the delivery slip following the standard Odoo flow. Once the delivery slip is confirmed, go to the sales order and click “Sync shipment”. This will update the information on the Mollie dashboard and release the payment of that order.
 
 ## Enable automatic sync.
-To avoid having to click the “Sync shipment” button every time we are shipping products, we have the option to enable automatic synchronization. To enable this go to the payment acquirer and enable the option “Mollie Auto Sync Shipment”. This will run a cron job every hour.
+To avoid having to click the “Sync shipment” button every time we are shipping products, we have the option to enable automatic synchronization. To enable this go to the payment provider and enable the option “Mollie Auto Sync Shipment”. This will run a cron job every hour.
 
-![image](https://user-images.githubusercontent.com/59664044/114081644-1be9bf80-98ad-11eb-8ad6-234e8fa4f355.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/7602bd08-435e-429d-b72d-b6515a6e7bd7">
  
-You can change the time between 2 synchronizations by adjusting the scheduled action “Mollie: sync shipment data”. To do so go to debug mode.  
+You can change the time between 2 synchronizations by adjusting the scheduled action “Mollie: sync shipment data”. 
+
+To do so go to debug mode.  
 Navigate to Settings / Technical / Scheduled Actions / Mollie: sync shipment data and adjust the settings according to your preferences:
 
-![image](https://user-images.githubusercontent.com/59664044/114081756-3e7bd880-98ad-11eb-88d4-17eb8ea9f251.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/774b1edf-0c81-4b30-a8b9-074690126151">
  
 ## Maintenance and Support
-### V15 (standard functions)
+### V17 (standard functions)
 
 Mollie standard futures are included in native Odoo. 
-For troubleshooting please consult: https://www.odoo.com/documentation/15.0/applications/general/payment_acquirers/mollie.html?highlight=mollie#mollie
+For troubleshooting please consult: https://www.odoo.com/documentation/17.0/applications/general/payment_acquirers/mollie.html?highlight=mollie#mollie
 
-### V14 (and advanced extensions V15)
+### V15 & V16 (and advanced extensions V17)
 
 For support please contact Mollie support by mail support@mollie.com.    
 This module is maintained by Applix.    
-[www.applix.be](www.applix.be)  
-[odoo@applix.be](mailto:odoo@applix.be)  
+[www.droggol.com](https://www.droggol.com)  
+[odoo@droggol.be](mailto:odoo@droggol.be)  
 
 
