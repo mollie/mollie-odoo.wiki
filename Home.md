@@ -7,6 +7,7 @@ Information on how to install, update and configure each of the Mollie Odoo adva
 
 ### Our individual pages:
 [Mollie Balance Sync module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Balance-Sync-module)
+
 [Mollie Payments (extended) module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-(extended)-Module)  
 [Mollie Settlement module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Settlements-module)  
 [Mollie Shipment Sync module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Shipment-Sync-module)  
