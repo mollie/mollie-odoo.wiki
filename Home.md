@@ -1,6 +1,8 @@
 # Welcome to the Wiki page of Mollie Odoo 
-The Mollie Odoo standard features have been integrated in native Odoo as of V15. 
+The Mollie Odoo standard features have been integrated in native Odoo as of V15.
+
 You can find extra information in this wiki for the advanced feature extensions available in the [public marketplace](https://apps.odoo.com/apps/modules/browse?search=mollie).
+
 Information on how to install, update and configure each of the Mollie Odoo advanced extensions.
 
 ### Our individual pages:
