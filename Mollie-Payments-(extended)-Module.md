@@ -45,6 +45,7 @@ Copy the Live & Test API key into the appropriate fields in Odoo. Copy the Profi
 <img width="1710" alt="image" src="https://github.com/user-attachments/assets/29811f74-b4c4-4696-bf58-fc80df7ffbfa">
 <img width="763" alt="image" src="https://github.com/user-attachments/assets/520370c0-af29-466a-b95a-264e22589641">
 
+
 Click on Configuration tab and click on sync payment method button. This will fetch the activated payments that are active on the dashboard. Supported payment icons are fetched or downloaded from the Mollie API automatically.
 
 
@@ -55,11 +56,13 @@ _Note: if changes are made on the Mollie dashboard, the changes will only reflec
 
 The last mandatory setting is to set the default Journal that will be used for the payment transactions. We strongly recommend creating a separate journal for Mollie.
 
-![payments module4](https://user-images.githubusercontent.com/59664044/114063379-d4593880-9898-11eb-8645-5596f206ea02.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/1b22393a-7f6d-435a-b9f1-13cafdb14649">
+
 
 Move the State of the payment provider to ‘Enabled’ and you are good to go! From now on you can accept payments on your webshop or send out payment links.
 
-![payments module5](https://user-images.githubusercontent.com/59664044/114063381-d4f1cf00-9898-11eb-9e11-f929630dc5d0.png)
+<img width="470" alt="image" src="https://github.com/user-attachments/assets/ef93ea16-621b-41cf-b392-434629f5258b">
+
  
 ## Set up a different payment journal for each payment method
 Mollie is able to specify the journal on which the payments will be booked per payment method. This makes it easier to reconcile the payments within the correct journal. In this example we will set up a different journal for Paypal.
