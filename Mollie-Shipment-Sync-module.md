@@ -15,6 +15,10 @@ Currently supported versions are:
 * V17
 * 	V16
 *	V15
+* V14
+* 	V13
+*	V12
+
 
 ## Installation
 
