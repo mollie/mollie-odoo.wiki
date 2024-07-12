@@ -13,6 +13,8 @@ The Mollie Odoo standard features have been integrated in native Odoo as of V15.
 Here you can find information about how to install, update and configure the Mollie Payment Gateway extension into your Odoo environment.  
 Please always use the appropriate version for your database version.  
 Currently supported versions are:
+* V17
+* V16
 * V15
 * V14
 * V13
@@ -32,7 +34,7 @@ _Note: Should you encounter a '500 internal server error' please refer to sectio
 
 
 ## Quick Start Configuration
-Open Accounting/Invoicing > Configuration > Payments > Payment Acquirers.  
+Open Sales > Configuration > Payments > Payment Providers.  
 
 Select the Mollie instance.  
 
@@ -40,15 +42,16 @@ Fill the API keys and credentials. You can find these on your Mollie dashboard u
 
 Copy the Live & Test API key into the appropriate fields in Odoo. Copy the Profile ID as well if you want to accept credit card payments. This is mandatory as the Mollie module is using Mollie Components during checkout.
 
-![payments module1](https://user-images.githubusercontent.com/59664044/114063371-d28f7500-9898-11eb-978b-0caa5faf763e.png)
-![payments module2](https://user-images.githubusercontent.com/59664044/114063374-d3280b80-9898-11eb-9db7-d06a866198f3.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/29811f74-b4c4-4696-bf58-fc80df7ffbfa">
+<img width="763" alt="image" src="https://github.com/user-attachments/assets/520370c0-af29-466a-b95a-264e22589641">
 
-Click on Mollie Payment Methods tab and click on sync payment method button. This will fetch the activated payments that are active on the dashboard. Supported payment icons are fetched or downloaded from the Mollie API automatically.
+Click on Configuration tab and click on sync payment method button. This will fetch the activated payments that are active on the dashboard. Supported payment icons are fetched or downloaded from the Mollie API automatically.
 
 
 _Note: if changes are made on the Mollie dashboard, the changes will only reflect in Odoo after the Sync Payment methods is clicked again._
 
-![payments module3](https://user-images.githubusercontent.com/59664044/114063377-d3c0a200-9898-11eb-89e8-53109cdb64bc.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/59363647-4834-41cf-8ef1-81dc3d111dd9">
+
 
 The last mandatory setting is to set the default Journal that will be used for the payment transactions. We strongly recommend creating a separate journal for Mollie.
 
