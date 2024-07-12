@@ -1,6 +1,6 @@
 # Welcome to the Wiki page of Mollie Odoo 
 The Mollie Odoo standard features have been integrated in native Odoo as of V15. 
-You can find extra information in this wiki for the advanced feature extensions available in the public marketplace.
+You can find extra information in this wiki for the advanced feature extensions available in the public marketplace (odoo.com/apps).
 Information on how to install, update and configure each of the Mollie Odoo advanced extensions.
 
 ### Our individual pages:
@@ -11,20 +11,18 @@ Information on how to install, update and configure each of the Mollie Odoo adva
 ### Some general notes:
 * Please always use the appropriate version for your database version.
 * Currently supported versions are:
-> * V15 (Basic native integration within Odoo + stand-alone apps)
-> * V14 (Stand-alone app)
-> * V13 (Stand-alone app) 
-> * V12 (Stand-alone app)
+> * V17 (Basic native integration within Odoo + stand-alone apps)
+> * V16 (Stand-alone app)
+> * V15 (Stand-alone app) 
 
 ## Maintenance and Support
-### V15 (standard functions)
 
 Mollie standard futures are included in native Odoo. 
-For troubleshooting please consult: https://www.odoo.com/documentation/15.0/applications/general/payment_acquirers/mollie.html?highlight=mollie#mollie
+For troubleshooting please consult: https://www.odoo.com/documentation/17.0/applications/general/payment_acquirers/mollie.html?highlight=mollie#mollie
 
-### V14 (and advanced extensions V15)
+### advanced extensions
 
 For support please contact Mollie support by mail support@mollie.com.    
-This module is maintained by Applix.    
-[www.applix.be](www.applix.be)  
-[odoo@applix.be](mailto:odoo@applix.be)  
+This module is maintained by Droggol.    
+[www.droggol.com](www.droggol.com)  
+[odoo@droggol.be](mailto:odoo@droggol.be)  
