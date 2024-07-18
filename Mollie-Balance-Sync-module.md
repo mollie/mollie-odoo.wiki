@@ -10,16 +10,11 @@
 
 ## General
 The Mollie Odoo standard features have been integrated in native Odoo as of V15. 
-Here you can find information about how to install, update and configure the Mollie Payment Gateway extension into your Odoo environment.  
+Here you can find information about how to install, update and configure the Mollie Balance Sync extension into your Odoo environment.  
 Please always use the appropriate version for your database version.  
 Currently supported versions are:
 * V17
 * V16
-* V15
-* V14
-* V13
-* V12
-
 
 ## Installation
 To install this module on Odoo, you need to:  
@@ -28,7 +23,7 @@ Download the module and add it to your Odoo addons folder or click the ‘deploy
 
 The module needs the python dependency “mollie-api-python”. On Odoo.sh add the requirements.txt file to the root of your project or install the dependencies by running this command on your server: “pip3 install -r requirements.txt”.  
 
-Afterward, log on to your Odoo server and go to the Apps menu. Turn on debug mode and update the list by clicking on the "Update Apps List" link. Now install the module payment_mollie_official by clicking on the install button.
+Afterward, log on to your Odoo server and go to the Apps menu. Turn on debug mode and update the list by clicking on the "Update Apps List" link. Now install the module mollie_balance_sync by clicking on the install button.
 
 _Note: Should you encounter a '500 internal server error' please refer to section [Manually upgrade module](#Manually-Upgrade-Module)_
 
@@ -36,9 +31,15 @@ _Note: Should you encounter a '500 internal server error' please refer to sectio
 ## Quick Start Configuration
 Open Sales > Configuration > Payments > Payment Providers.  
 
-Select the Mollie instance.  
+Select the Mollie instance.
 
-Fill the API keys and credentials. You can find these on your Mollie dashboard under the Developers menu:  
+Fill in the API keys and credentials. To generate these, you need to configure an organisation token in the Mollie Dashboard, under the Developers menu:
+
+Here, you need to create a token.
+
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/b5309012-93fe-4195-8349-540aef4fd067">
+
+Set the following checkboxes and create the token:
 
 Copy the Live & Test API key into the appropriate fields in Odoo. Copy the Profile ID as well if you want to accept credit card payments. This is mandatory as the Mollie module is using Mollie Components during checkout.
 
