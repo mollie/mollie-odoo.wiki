@@ -8,10 +8,10 @@ Information on how to install, update and configure each of the Mollie Odoo adva
 ### Our individual pages:
 
 [Mollie Payments (extended) module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-(extended)-Module)  
+[Mollie Balance Sync module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Balance-Sync-module)
+[Mollie Fees module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Fees-module)  
 [Mollie Settlement module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Settlements-module)  
 [Mollie Shipment Sync module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Shipment-Sync-module)  
-[Mollie Fees module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Fees-module)  
-[Mollie Balance Sync module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Balance-Sync-module)
 
 ### Some general notes:
 * Please always use the appropriate version for your database version.
