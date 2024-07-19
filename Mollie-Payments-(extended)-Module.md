@@ -104,12 +104,12 @@ _Note: the voucher type on the product will overrule the product type set in the
 ### Standard method
 It is possible to refund your customer directly within Odoo.  This is handled by credit notes. Any credit note that is created from a sales order or invoice that was paid with Mollie will show an extra option:
 
-![payments module10](https://user-images.githubusercontent.com/59664044/114063395-d91dec80-9898-11eb-86ad-dfad0b973786.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/b53ab410-c944-4c8c-9895-1fd309a68965">
 
 When clicking the button. The pop up will ask you to refund the amount equal to the invoice. If a part of the invoice is non refundable, then the maximum amount refundable will be set.
 In this example 10€ was paid with a voucher, which is not refundable:
 
-![payments module11](https://user-images.githubusercontent.com/59664044/114063399-d9b68300-9898-11eb-968d-c2210ddb2522.png)
+<img width="1117" alt="image" src="https://github.com/user-attachments/assets/65c326a8-8360-4a58-9206-fcbb61fe8a08">
 
 Clicking the create payment button will immediately refund the customer. 
 
