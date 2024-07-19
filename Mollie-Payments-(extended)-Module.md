@@ -96,9 +96,7 @@ Open the payment method "Vouchers" and set the corresponding category to match t
 
 _Note: only 1 category can be matched with 1 voucher type._
 
-To set the voucher type on a product. Open the product template and set the voucher type.
-
-![payments module9](https://user-images.githubusercontent.com/59664044/114063391-d7ecbf80-9898-11eb-8681-94f54aaddeef.png)
+To set the voucher type on a product, fill in the product column.
 
 _Note: the voucher type on the product will overrule the product type set in the category in case there is a conflict._  
 
