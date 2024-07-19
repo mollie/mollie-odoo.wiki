@@ -74,9 +74,13 @@ Open the invoicing or accounting App. Click on the Configuration / Payments jour
 
 In this example we will create a new journal “Paypal”.
 Once this is done, you can set the journal on the desired payment method in the Mollie payment provider module.
+
 Go to the payment method that you want to link the new journal to.
+
 <img width="1710" alt="image" src="https://github.com/user-attachments/assets/db78191f-9dee-467f-bb14-9c1abc73d1c3">
+
 Link the payment method.
+
 <img width="1710" alt="image" src="https://github.com/user-attachments/assets/8012909a-1583-4638-8618-64e977a16ecc">
 
 
