@@ -124,19 +124,19 @@ Now you can upload any icon of the proper format.
 
 
 ## How to configure extra fees
-If you want to add additional fees for payments through Mollie you can configure them under 'Payment Acquirers > Mollie > Tab Fees'.
+If you want to add additional fees for payments through Mollie you can configure them under 'Payment Providers > Mollie > Configuration > Payment Methods > Fees'.
 There is a possibility to distinguish between fixed or variable fees for both domestic and international payments. Setting up both fixed and variable fees together is supported. Your personal fee will be added to the total payment fee.
 
-![image](https://user-images.githubusercontent.com/57197399/135595269-b61b764c-b96a-40fe-a331-3f73d6e9ace6.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/b2c35bf4-4a6f-4c63-8f4e-744786648079">
 
 Check the box for add extra fees.
 4 fields will appear to configure the specific fees.
 Note that variables fees are percentage based.
 
 ## How to set up single-click credit card payments
-If you want to enable single-click credit card payments through Mollie you can configure them under 'Payment Acquirers > Mollie > Tab Credentials'. Enable the checkbox 
+If you want to enable single-click credit card payments through Mollie you can configure them under 'Payment Providers > Mollie > Tab Credentials'. Enable the checkbox 
 
-![image](https://user-images.githubusercontent.com/57197399/148792364-13d35944-2df9-4ba2-94e8-f40b0ebeef06.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/c8782961-2d05-4f56-a2bd-fd75b61bb7b4">
 
 This will enable the user to use saved cards on file or enter a new card.
 ![image](https://user-images.githubusercontent.com/57197399/148794619-7f1789bb-ced0-4ebc-b77d-c6ae459920f8.png)
