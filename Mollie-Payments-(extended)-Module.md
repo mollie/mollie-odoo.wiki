@@ -163,14 +163,14 @@ Or if you feel comfortable with Shell commands you can also try this command as 
 
 
 ## Maintenance and Support
-### V15 (standard functions)
+### V17 (standard functions)
 
 Mollie standard futures are included in native Odoo. 
-For troubleshooting please consult: https://www.odoo.com/documentation/15.0/applications/general/payment_acquirers/mollie.html?highlight=mollie#mollie
+For troubleshooting please consult: https://www.odoo.com/documentation/17.0/applications/general/payment_acquirers/mollie.html?highlight=mollie#mollie
 
-### V14 (and advanced extensions V15)
+### V16 and 16 (and advanced extensions V17)
 
 For support please contact Mollie support by mail support@mollie.com.    
-This module is maintained by Applix.    
-[www.applix.be](www.applix.be)  
-[odoo@applix.be](mailto:odoo@applix.be)  
+This module is maintained by Droggol.    
+[www.droggol.com](www.droggol.com)  
+[odoo@droggol.be](mailto:odoo@droggol.be)  
