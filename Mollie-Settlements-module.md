@@ -10,10 +10,10 @@ Here you can find information about how to install, update and configure the Mol
 Please always use the appropriate version for your database version.
 
 Currently supported versions are:
+* V16
 * V15
 * V14
 * V13
-* V12
 
 ## Installation
 
@@ -48,14 +48,14 @@ That’s it. You can start synchronizing your settlements as bank statements to 
 ![image](https://user-images.githubusercontent.com/59664044/114076964-8ef03780-98a7-11eb-8272-6274b3b21ee9.png)
 
 ## Maintenance and Support
-### V15 (standard functions)
+### V16 (standard functions)
 
 Mollie standard futures are included in native Odoo. 
 For troubleshooting please consult: https://www.odoo.com/documentation/15.0/applications/general/payment_acquirers/mollie.html?highlight=mollie#mollie
 
-### V14 (and advanced extensions V15)
+### V15 and V14 (and advanced extensions V16)
 
 For support please contact Mollie support by mail support@mollie.com.    
-This module is maintained by Applix.    
-[www.applix.be](www.applix.be)  
-[odoo@applix.be](mailto:odoo@applix.be)  
+This module is maintained by Droggol.    
+[www.droggol.com](www.droggol.com)  
+[odoo@droggol.be](mailto:odoo@droggol.be)  
