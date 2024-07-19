@@ -113,19 +113,6 @@ In this example 10€ was paid with a voucher, which is not refundable:
 
 Clicking the create payment button will immediately refund the customer. 
 
-### Refund without credit note
-
-There is another way to refund a payment directly, however, the system will not generate a credit note. The credit note will have to be generated manually.
-
-On the payment itself there is a button 'refund'
-
-![image](https://user-images.githubusercontent.com/57197399/148798146-ad68d2f7-e0d9-4d37-84a5-086e1de875cc.png)
-
-Clicking the refund button will allow you to select your refund amount
-
-![image](https://user-images.githubusercontent.com/57197399/148798223-31110746-1041-4113-9761-181caf5d18a9.png)
-
-
 
 ## How to add new translations for payment methods
 When you have added a new language in Odoo the payment method translations are not updated by default.
