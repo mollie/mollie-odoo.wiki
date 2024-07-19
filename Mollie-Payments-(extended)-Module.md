@@ -90,9 +90,9 @@ That’s it, now all paypal payments will be set on the correct journal, which w
 With Mollie it is possible to accept vouchers as a payment method.  To be able to do this we need to let Mollie know which products we are selling. This can be handled on category level or on product level.
 
 To set the type of voucher on category level go to Invoicing / Configuration / Payment Acquirers and choose Mollie.  
-Open the tab Voucher Configuration and set the corresponding category to match the correct voucher type.  
+Open the payment method "Vouchers" and set the corresponding category to match the correct voucher type.  
 
-![payments module8](https://user-images.githubusercontent.com/59664044/114063388-d6bb9280-9898-11eb-8694-f056f3dc84b5.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/6f6ba82a-6414-4c25-be6a-4fe9f558eefe">
 
 _Note: only 1 category can be matched with 1 voucher type._
 
