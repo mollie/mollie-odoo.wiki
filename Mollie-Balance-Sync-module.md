@@ -43,6 +43,15 @@ Set the following checkboxes and create the token:
 
 <img width="898" alt="image" src="https://github.com/user-attachments/assets/02f49aaa-c912-48e3-809b-6b9e05efb07c">
 
+Copy the Organisation token. !This is the only time that you can copy it!
+
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/ef6c7dca-ca66-4938-ac36-9960fcde5ce7">
+
+
+
+
+
+
 
 Copy the Live & Test API key into the appropriate fields in Odoo. Copy the Profile ID as well if you want to accept credit card payments. This is mandatory as the Mollie module is using Mollie Components during checkout.
 
