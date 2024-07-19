@@ -113,17 +113,7 @@ In this example 10€ was paid with a voucher, which is not refundable:
 
 Clicking the create payment button will immediately refund the customer. 
 
-
-## How to add new translations for payment methods
-When you have added a new language in Odoo the payment method translations are not updated by default.
-Go to your payment acquirers > payment methods and sync the payment methods
-
-![image](https://user-images.githubusercontent.com/57197399/135591494-110584ce-ede6-43b4-94a7-c1a4abb1926c.png)
-
-If you want to personalize the translation, click edit and the default language will appear in the right upper corner of the title of the payment method. Clicking this will allow you to change the proposed translations.
-
-![image](https://user-images.githubusercontent.com/57197399/135617710-078f2ecf-3f0b-4239-bb29-2d29748f6e39.png)
-
+It is also possible to refund the Mollie payment directly from the incoming payment, but then the credit note would have to be generated manually.
 
 ## How to add new icons for payment methods
 When you want to add new payment icons to a payment method you can search for them in the dropdown or click search more for a more elaborate list. If the required payment icon is not in the list, sync your payment methods again to refresh the list with the most recent icons.
