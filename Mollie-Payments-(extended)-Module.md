@@ -116,25 +116,11 @@ Clicking the create payment button will immediately refund the customer.
 It is also possible to refund the Mollie payment directly from the incoming payment, but then the credit note would have to be generated manually.
 
 ## How to add new icons for payment methods
-When you want to add new payment icons to a payment method you can search for them in the dropdown or click search more for a more elaborate list. If the required payment icon is not in the list, sync your payment methods again to refresh the list with the most recent icons.
+When you want to add new payment icons to a payment method you can hover over the icon on the payment method and press edit.
 
-![image](https://user-images.githubusercontent.com/57197399/135593980-82bb15ab-668b-4d4c-9c38-da2dc1b1fc0b.png)
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/3589bb5c-7830-4baf-a4d5-eb82364cced1">
 
-![image](https://user-images.githubusercontent.com/57197399/135594451-58e66a45-802e-4515-b3ec-ce52beeb49a0.png)
-
-_Note:_ When the payment icons are outdated or the icons of a previous payment provider are still stored there is a way to refresh the look of the icons. To refresh the icons you need to enable the developer mode in odoo (1). 
-Go to Configuration > Payment icons (2)
-Delete Select all (applicable) icons (3)(4)
-
-![image](https://user-images.githubusercontent.com/57197399/150796599-5c5e93d2-6365-4afe-808a-c6994b60c2cb.png)
-
-![image](https://user-images.githubusercontent.com/57197399/150796699-fc72eb02-4bb9-4bf1-9980-929166a5d88d.png)
-
-Delete the mollie payment methods (5)
-Resync the payment methods (6)
-
-![image](https://user-images.githubusercontent.com/57197399/150797344-c9ff929a-30d3-4d0b-b114-46b134d27465.png)
-
+Now you can upload any icon of the proper format.
 
 
 ## How to configure extra fees
