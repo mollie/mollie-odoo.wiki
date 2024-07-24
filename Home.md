@@ -13,9 +13,10 @@ Information on how to install, update and configure each of the Mollie Odoo adva
 
 [Mollie Fees module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Fees-module)  
 
+[Mollie Shipment Sync module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Shipment-Sync-module)  
+
 [Mollie Settlement module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Settlements-module)  
 
-[Mollie Shipment Sync module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Shipment-Sync-module)  
 
 ### Some general notes:
 * Please always use the appropriate version for your database version.
