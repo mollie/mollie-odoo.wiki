@@ -6,16 +6,15 @@
 
 ## General
 The Mollie Odoo standard features have been integrated in native Odoo as of V15. 
-Here you can find information about how to install, update and configure the Mollie Balance Sync extension into your Odoo environment.  
-Please always use the appropriate version for your database version.  
+Here you can find information about how to install, update and configure the Fees for Mollie Payments Extended extension into your Odoo environment.
+Please note that this module is an addition tob the Mollie Payments Extended module, the configuration details for this module can be found here: [Mollie Payments (extended) module](https://github.com/mollie/mollie-odoo/wiki/Mollie-Payments-(extended)-Module)
 Currently supported versions are:
 * V17
-* V16
 
 ## Installation
 To install this module on Odoo, you need to:  
 
-Download the module and add it to your Odoo addons folder or click the ‘deploy on Odoo.sh’ button on the Odoo app store. The name of the module is payment_mollie_official. 
+Download the module and add it to your Odoo addons folder or click the ‘deploy on Odoo.sh’ button on the Odoo app store. The name of the module is payment_mollie_official_fees. 
 
 The module needs the python dependency “mollie-api-python”. On Odoo.sh add the requirements.txt file to the root of your project or install the dependencies by running this command on your server: “pip3 install -r requirements.txt”.  
 
@@ -25,7 +24,7 @@ _Note: Should you encounter a '500 internal server error' please refer to sectio
 
 
 ## Quick Start Configuration
-Open Sales > Configuration > Payments > Payment Providers.  
+Open Website > Configuration > Ecommerce > Payment Providers.  
 
 Select the Mollie instance.
 
