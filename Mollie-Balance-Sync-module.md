@@ -47,24 +47,15 @@ Copy the Organisation token. !This is the only time that you can copy it!
 
 <img width="1710" alt="image" src="https://github.com/user-attachments/assets/ef6c7dca-ca66-4938-ac36-9960fcde5ce7">
 
+Open Accounting > Configuration > Journals and create new journal with type bank.
+
+Fill the API key and select Bank feeds to Mollie Balance Synchronization. 
+
+
+![image](https://github.com/user-attachments/assets/27c0370d-afce-4da1-92c0-b5a040fb811b)
 
 
 
-
-
-
-Copy the Live & Test API key into the appropriate fields in Odoo. Copy the Profile ID as well if you want to accept credit card payments. This is mandatory as the Mollie module is using Mollie Components during checkout.
-
-<img width="1710" alt="image" src="https://github.com/user-attachments/assets/29811f74-b4c4-4696-bf58-fc80df7ffbfa">
-<img width="763" alt="image" src="https://github.com/user-attachments/assets/520370c0-af29-466a-b95a-264e22589641">
-
-
-Click on Configuration tab and click on sync payment method button. This will fetch the activated payments that are active on the dashboard. Supported payment icons are fetched or downloaded from the Mollie API automatically.
-
-
-_Note: if changes are made on the Mollie dashboard, the changes will only reflect in Odoo after the Sync Payment methods is clicked again._
-
-<img width="1710" alt="image" src="https://github.com/user-attachments/assets/59363647-4834-41cf-8ef1-81dc3d111dd9">
 
 
 The last mandatory setting is to set the default Journal that will be used for the payment transactions. We strongly recommend creating a separate journal for Mollie.
