@@ -51,7 +51,7 @@ Open Accounting > Configuration > Journals and create new journal with type bank
 
 Fill the API key and select Bank feeds to Mollie Balance Synchronization. 
 
-![image](https://github.com/user-attachments/assets/5c9c1a15-9550-44d7-8daa-08ca7a7e6876)
+![image](https://github.com/user-attachments/assets/e8d30271-62c4-4d13-94ae-534afdc24c35)
 
 Do the initial sync.
 
